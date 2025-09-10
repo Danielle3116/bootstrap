@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I-HUB - Landing Page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    html {
+      scroll-behavior: smooth; /* smooth scroll effect */
+    }
+    body {
+      background: url('batstate.png') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Roboto Mono', monospace;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.5);
+      position: absolute;
+      top:0;left:0;right:0;bottom:0;
+      z-index: -1;
+    }
+    .navbar {
+      background-color: #cc0000; /* lighter red */
+    }
+    .navbar a {
+      color: white !important;
+      transition: transform 0.2s;
+    }
+    .navbar a:hover {
+      transform: scale(1.1);
+    }
+    .content-box {
+      background: rgba(255,255,255,0.9);
+      border: 2px solid #b30000;
+      border-radius: 12px;
+      padding: 30px;
+      margin: 40px auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    .content-box h2, .content-box h3 {
+      color: #920717;
+    }
+    .year-level-card {
+      background-color: rgba(139, 0, 0, 0.8);
+      padding: 20px;
+      width: 220px;
+      height: 150px;
+      text-align: center;
+      border-radius: 10px;
+      margin: 10px;
+      transition: transform 0.2s, background 0.2s;
+      border: 2px solid white;
+    }
+    .year-level-card:hover {
+      transform: scale(1.05);
+      background: white;
+      border: 2px solid #b30000;
+    }
+    .year-level-card p {
+      color: white;
+    }
+    .year-level-card:hover p {
+      color: #920717;
+    }
+    footer {
+      background: #cc0000; /* lighter red */
+      color: white;
+      padding: 20px 10px;
+    }
+    footer .row {
+      align-items: center;
+    }
+    footer img {
+      width: 100%;
+      max-height: 150px;
+      object-fit: contain;
+    }
+    footer .footer-center {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="overlay"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg px-4">
+  <a class="navbar-brand text-white fw-bold" href="#">
+    <img src="logo.png" alt="I-HUB Logo" width="80"> I-HUB
+  </a>
+  <div class="collapse navbar-collapse">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+      <li class="nav-item"><a href="#modules" class="nav-link"><i class="fas fa-play-circle"></i> Explore</a></li>
+      <li class="nav-item"><a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- BOX 1: DESCRIPTION -->
+<div class="container">
+  <div class="content-box text-center">
+    <h3><strong>Teach and learn in the digital age with I-HUB: your online IT resources hub.</strong></h3>
+    <p>From beginner modules to advanced tutorials, I-HUB offers the flexibility to enhance your IT education at Batangas State University, Lipa Campus. Our platform is designed to adapt to all learners’ needs, providing essential resources that empower students to grow and succeed in their IT journey today and into the future.</p>
+  </div>
+
+  <!-- BOX 2: MODULES -->
+  <div id="modules" class="content-box text-center">
+    <h2>Modules Selection</h2>
+    <div class="d-flex justify-content-center flex-wrap">
+      <div class="year-level-card"><p>First Year Modules</p></div>
+      <div class="year-level-card"><p>Second Year Modules</p></div>
+      <div class="year-level-card"><p>Third Year Modules</p></div>
+      <div class="year-level-card"><p>Fourth Year Modules</p></div>
+    </div>
+  </div>
+
+  <!-- BOX 3: VISION & MISSION -->
+  <div id="about" class="content-box">
+    <h2>Our Vision and Mission</h2>
+    <p><strong>Vision:</strong> I-HUB your online IT resources hub at Batangas State University, Lipa Campus! We are dedicated to empowering students with the knowledge and skills they need to thrive in the digital age.</p>
+    <p><strong>Mission:</strong> Our platform is designed to cater to all learners, from beginners to advanced students. We offer a comprehensive collection of modules, tutorials, and resources that cover a wide range of IT topics.</p>
+    <ul>
+      <li>Enhance their IT education at their own pace.</li>
+      <li>Develop in-demand skills for successful careers.</li>
+      <li>Connect with a supportive community of fellow learners.</li>
+    </ul>
+  </div>
+
+  <!-- BOX 4: LOGO MEANING -->
+  <div class="content-box text-center">
+    <h2>Logo Meaning of I-HUB: Online IT Modules Hub</h2>
+    <img src="logo.png" alt="I-HUB Logo" width="120" class="mb-3">
+    <p>Our logo represents the essence of our platform—connectivity, technology, and innovation. The white circular symbol with lines and nodes depicts a digital network, symbolizing seamless exchange of information and IT resources.</p>
+    <ul class="text-start">
+      <li>Technology and Connectivity</li>
+      <li>Collaboration and Growth</li>
+      <li>Innovation and Education</li>
+    </ul>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="mt-4">
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Left BSU Logo -->
+      <div class="col-md-4 text-center">
+        <img src="bsu.png" alt="BSU Logo">
+      </div>
+      <!-- Center Motto -->
+      <div class="col-md-4 footer-center">
+        <p class="mb-2">Leading Innovations, Transforming Lives, Building the Nation</p>
+        <small>© 2025 I-HUB. All Rights Reserved.</small>
+      </div>
+      <!-- Right IT Logo -->
+      <div class="col-md-4 text-center">
+        <img src="it.png" alt="IT Logo">
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
